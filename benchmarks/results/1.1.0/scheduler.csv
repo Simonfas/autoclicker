@@ -1,0 +1,8 @@
+version,os,logical_cpus,mode,target_cps,window,optout_requested,optout_applied,repeat,elapsed_seconds,completed,received,actual_cps,deviation_pct,cpu_core_pct,cpu_total_pct,skipped,error
+1.1.0,"Microsoft Windows NT 6.2.9200.0",16,scheduler,10,visible,False,False,1,10.001,100,,9.999,-0.013,3.281,0.205,0,"Duration limit reached"
+1.1.0,"Microsoft Windows NT 6.2.9200.0",16,scheduler,10,visible,False,False,2,10.001,100,,9.999,-0.006,1.562,0.098,0,"Duration limit reached"
+1.1.0,"Microsoft Windows NT 6.2.9200.0",16,scheduler,10,visible,False,False,3,10.015,100,,9.985,-0.149,0.780,0.049,0,"Duration limit reached"
+1.1.0,"Microsoft Windows NT 6.2.9200.0",16,scheduler,10,visible,True,True,1,10.001,100,,9.999,-0.007,0.469,0.029,0,"Duration limit reached"
+1.1.0,"Microsoft Windows NT 6.2.9200.0",16,scheduler,10,visible,True,True,2,10.001,100,,9.999,-0.010,0.312,0.020,0,"Duration limit reached"
+1.1.0,"Microsoft Windows NT 6.2.9200.0",16,scheduler,10,visible,True,True,3,10.000,100,,10.000,-0.004,0.781,0.049,0,"Duration limit reached"
+1.1.0,"Microsoft Windows NT 6.2.9200.0",16,scheduler,10,minimized,False,False,1,10.009,100,,9.991,-0.089,0.312,0.020,0,"Duration limit reached"

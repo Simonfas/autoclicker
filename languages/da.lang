@@ -1,0 +1,234 @@
+# Stable key<TAB>translation. UTF-8. Preserve placeholders and trailing spaces.
+ui.could_not_read_update_configuration	Opdateringskonfiguration kunne ikke læses: 
+ui.check_for_updates	Søg efter opdateringer
+ui.check_automatically_on_startup	Søg automatisk ved opstart
+ui.open_release_page	Åbn udgivelsessiden
+ui.updates_are_not_configured_enter_owner_repository_in_release_repository_txt	Opdateringer er ikke konfigureret. Angiv ejer/repository i release-repository.txt ved siden af EXE-filen, og genstart.
+ui.already_checking_for_updates	Søger allerede efter opdateringer.
+ui.update_check_failed	Opdateringstjek mislykkedes: 
+ui.no_newer_stable_version_found	Ingen nyere stabil version fundet.
+ui.new_version_available	Ny version fundet: 
+ui.open_the_release_page_to_download_and_install_the_update_yourself	Åbn udgivelsessiden for selv at hente og installere opdateringen?
+ui.use_the_menu_to_open_the_release_page	Brug menuen til at åbne udgivelsessiden.
+ui.start_or_stop_autoclicker	Start eller stop autoclicker
+ui.mouse_hold_cps_not_applicable	MUSEHOLD — CPS IKKE RELEVANT
+ui.pulse_target_deviation	PULS / AFVIGELSE FRA MÅL
+ui.actual_0_0_0_1_0_0_cps_2_0_0_0_0_0_0	MÅLT {0:0.0} / {1:0.0} CPS    Δ {2:+0.0;-0.0;0.0}%
+ui.profiles	PROFILER
+ui.load_profile	Indlæs profil
+ui.select_a_profile_or_save_your_current_settings	Vælg en profil, eller gem dine nuværende indstillinger.
+ui.close	LUK
+ui.profiles_recovered_from_backup	Profiler gendannet fra sikkerhedskopi.
+ui.profiles_could_not_be_read_the_existing_file_is_protected_from_being_overwr	Profiler kunne ikke læses; den eksisterende fil er beskyttet mod overskrivning.
+ui.target_cps	MÅL CPS
+ui.actual_cps_2_sec	MÅLT CPS (2 SEK.)
+ui.controls	STYRING
+ui.advanced	AVANCERET
+ui.speed_cps	HASTIGHED (CPS)
+ui.click_interval	TID MELLEM KLIK
+ui.click_interval_2	Tid mellem klik
+ui.milliseconds	Millisekunder
+ui.seconds	Sekunder
+ui.left_click	Venstreklik
+ui.right_click	Højreklik
+ui.middle_click	Midterklik
+ui.x1_back	X1 (tilbage)
+ui.x2_forward	X2 (frem)
+ui.mouse_button	Museknap
+ui.trigger_mode	TRIGGER-TILSTAND
+ui.hold	HOLD NEDE
+ui.hold_the_hotkey_down_or_select_toggle	Hold genvejstasten nede, eller vælg Toggle.
+ui.mouse_action	MUSEHANDLING
+ui.repeat_clicks	GENTAG KLIK
+ui.hold_mouse_button	HOLD MUSEKNAP
+ui.press_time_ms	TRYKTID PR. KLIK (MS)
+ui.press_time	Tryktid pr. klik
+ui.jitter_normal_distribution	JITTER (NORMALFORDELING)
+ui.click_limit	KLIK-GRÆNSE
+ui.duration_sec	VARIGHED (SEK)
+ui.delayed_start_sec	PLANLAGT START (SEK)
+ui.schedule	PLANLÆG
+ui.double_click	Dobbeltklik
+ui.click_sound	Lyd ved klik
+ui.test_clicks_here	TEST KLIK HER
+ui.held_down	 — HOLDES NEDE
+ui.registered	 — REGISTRERET
+ui.automation	AUTOMATISERING
+ui.activate	AKTIVER
+ui.click_the_switch_or_press_f6	Klik kontakten eller brug F6
+ui.clicks	Klik:
+ui.could_not_load_profiles	Kunne ikke læse profiler: 
+ui.panel_loaded_ready	Panel indlæst — klar til brug
+ui.global_hotkeys_could_not_start	Globale genveje kunne ikke startes
+ui.windows_input_hooks_could_not_be_created	Windows input-hooks kunne ikke oprettes
+ui.safety_stop_physical_mouse_movement	Sikkerhedsstop: fysisk musebevægelse
+ui.safety_stop_corner	Sikkerhedsstop: hjørne
+ui.emergency_stop	Nødstop: 
+ui.stop_hotkey	Stopgenvej: 
+ui.hold_hotkey_released	Hold-genvej sluppet
+ui.paused_window	PAUSE — VINDUE
+ui.active	AKTIV
+ui.starting_in	STARTER OM 
+ui.click_the_switch_to_start	Klik kontakten for at starte
+ui.could_not_save_settings	Kunne ikke gemme indstillinger: 
+ui.automation_updated	Automatisering opdateret
+ui.profile_loaded	Profil indlæst: 
+ui.save_as_new_profile	Gem som ny profil
+ui.update_active_profile	Opdater aktiv profil
+ui.delete_active_profile	Slet aktiv profil
+ui.delete_profile	Slet profilen 
+ui.profiles_2	Profiler
+ui.save_profile	Gem profil
+ui.profile_name_e_g_work	Profilnavn (fx Arbejde)
+ui.save	GEM
+ui.overwrite_profile	Overskriv profilen?
+ui.profile_saved	Profil gemt: 
+ui.input_hook_unavailable	Input-hook ikke tilgængelig
+ui.could_not_move_cursor	Kunne ikke flytte markøren
+ui.mouse_input_error_see_advanced_log	Museinputfejl — se avanceret log
+ui.hotkeys_unavailable	Genveje ikke tilgængelige
+ui.stopped_mouse_hold_ended	Stoppet — musehold afsluttet
+ui.stopped	Stoppet — 
+ui.clicks_2	 klik
+ui.skipped_delay_approx	Sprunget over (forsinkelse): ca. 
+ui.start_refused_safety_stop_and_hotkeys_require_working_input_hooks	Start afvist: nødstop og genveje kræver fungerende input-hooks
+ui.start_refused_point_sequence_is_empty	Start afvist: punktsekvens mangler punkter
+ui.select_a_trigger_other_than_the_automated_mouse_button	Vælg en anden trigger end den museknap, der automatiseres
+ui.start_refused_cursor_is_in_the_failsafe_corner	Start afvist: markøren står i nødstop-hjørnet
+ui.mouse_hold_stop	Musehold — stop: 
+ui.point_sequence_stop	Punktsekvens — stop: 
+ui.one_click_every	Et klik hver 
+ui.started_hold_release_cycle	Startet — hold/slip-cyklus
+ui.started_holding_mouse_button	Startet — holder museknap nede
+ui.started_point_sequence	Startet — punktsekvens
+ui.started	Startet — 
+ui.partial_mouse_input_could_not_release_button_press_and_release_it_physicall	Delvist museinput: kunne ikke frigive knappen. Tryk og slip den fysisk.
+ui.sendinput_rejected_click	SendInput afviste klik (
+ui.2_error_code	/2, fejlkode 
+ui.check_target_application_permissions	). Kontrollér rettigheder for målprogrammet.
+ui.sendinput_rejected_mouse_input_error_code	SendInput afviste museinput (fejlkode 
+ui.point_sequences_require_repeated_clicks	Punktsekvens kræver gentagne klik
+ui.hold_release_cycle	HOLD / SLIP CYKLUS
+ui.continuous_mouse_hold	KONSTANT MUSETRYK
+ui.target_cps_sequence	MÅL CPS (SEKVENS)
+ui.cycle	CYKLUS
+ui.target_cps_limited	MÅL CPS (BEGRÆNSET)
+ui.sec	 SEK
+ui.change_position_mode_to_use_speed_presets	Skift positionstype for at bruge hastighedspresets
+ui.applied	 anvendt
+ui.scheduled_start_canceled	Planlagt start annulleret
+ui.stop_autoclicker_before_scheduling	Stop autoclickeren før planlagt start
+ui.select_a_delay_greater_than_0	Vælg en forsinkelse større end 0
+ui.cancel	ANNULLER
+ui.scheduled_start_in	Planlagt start om 
+ui.sec_2	 sek.
+ui.speed_cps_2	Hastighed (CPS)
+ui.automation_and_safety	Automatisering og sikkerhed
+ui.changes_take_effect_on_the_next_start	Ændringer træder i kraft ved næste start.
+ui.save_settings	GEM INDSTILLINGER
+ui.hotkeys	GENVEJSTASTER
+ui.separate_stop_optional	Separat stop (valgfri)
+ui.emergency_stop_2	Nødstop
+ui.global_hotkeys_use_physical_presses_only_and_also_reach_the_foreground_app_	Globale genveje bruger kun fysiske tryk. De sendes også videre til programmet i forgrunden. Vælg helst taster, som ikke har andre funktioner.
+ui.click_position	KLIKPOSITION
+ui.follow_cursor	Følg markøren
+ui.fixed_position	Fast position
+ui.point_sequence	Punktsekvens
+ui.pick_with_click	VÆLG MED KLIK
+ui.random_offset_pixels	Tilfældigt offset ± pixels
+ui.delay_after_point_ms	Pause efter punkt (ms)
+ui.add	TILFØJ
+ui.pick_point	VÆLG PUNKT
+ui.update	OPDATER
+ui.remove	FJERN
+ui.sequences_repeat_in_order_delay_begins_after_each_completed_click_double_cl	Sekvenser gentages i rækkefølge. Forsinkelsen starter efter hvert færdigt klik. Dobbeltklik, jitter og musehold er slået fra for sekvenser.
+ui.safety_and_windows	SIKKERHED OG VINDUER
+ui.stop_on_physical_mouse_movement	Stop ved fysisk musebevægelse
+ui.failsafe_at_top_left_corner_of_primary_screen	Nødstop i øverste venstre hjørne af primær skærm
+ui.only_app_empty_all	Kun program (tom = alle)
+ui.select_or_enter_a_process_name_without_exe_clicking_pauses_without_accumula	Vælg eller indtast procesnavnet uden .exe. Klik sættes på pause uden ophobet klikgæld, når et andet vindue er aktivt.
+ui.mouse_hold_cycles	MUSEHOLD I CYKLUSSER
+ui.repeat_hold_and_release	Gentag hold og slip
+ui.hold_down_ms	Hold nede (ms)
+ui.release_pause_ms	Slip / pause (ms)
+ui.applies_to_the_selected_mouse_button_the_click_limit_counts_completed_hold_	Gælder den valgte museknap. Klikgrænsen tæller afsluttede hold-cyklusser. 0 = ubegrænset.
+ui.could_not_activate_global_mouse_input	Kunne ikke aktivere globalt museinput.
+ui.click_the_desired_point_within_15_seconds	Klik på det ønskede punkt inden 15 sekunder.
+ui.point_selected	Punkt valgt: 
+ui.point_selection_canceled	Punktvalg annulleret.
+ui.hotkeys_must_be_different	Genvejstasterne må ikke være identiske.
+ui.add_at_least_one_point_to_the_sequence	Tilføj mindst ét punkt i sekvensen.
+ui.none	Ingen
+ui.click_interval_unit	Enhed for klikinterval
+ui.could_not_start_click_engine	Kunne ikke starte klikmotor: 
+ui.mouse_button_control_missing	Museknapstyring mangler
+ui.mouse_input_error	Museinputfejl: 
+ui.could_not_release_mouse_button	Kunne ikke slippe museknap: 
+ui.click_limit_reached	Klik-grænse nået
+ui.duration_limit_reached	Varighedsgrænse nået
+ui.click_error	Klikfejl: 
+ui.engine_error	Motorfejl: 
+ui.sf_autoclicker_is_already_running_check_the_system_tray	SF Autoclicker kører allerede. Se systembakken.
+ui.sf_autoclicker_is_already_running_with_different_permissions	SF Autoclicker kører allerede med andre rettigheder.
+ui.could_not_load_statistics	Kunne ikke læse statistik: 
+ui.open_window	Åbn vindue
+ui.minimize_to_system_tray	Minimér til systembakke
+ui.always_on_top	Altid øverst
+ui.start_minimized	Start minimeret
+ui.start_with_windows	Start med Windows
+ui.statistics_and_csv	Statistik og CSV
+ui.restart_as_administrator	Genstart som administrator
+ui.exit	Afslut
+ui.could_not_change_windows_startup	Kunne ikke ændre Windows-start: 
+ui.could_not_start_a_new_instance	Kunne ikke starte ny instans.
+ui.restart_failed	Genstart mislykkedes: 
+ui.uipi_higher_integrity_level	UIPI: Højere integritetsniveau
+ui.uipi_the_target_has_a_higher_integrity_level_windows_may_block_input	UIPI: Målprogrammet har højere integritetsniveau. Windows kan blokere input.
+ui.could_not_save_statistics	Kunne ikke gemme statistik: 
+ui.total_clicks_0_n0_longest_run_1_sessions_2	Samlede klik: {0:N0} | Længste kørsel: {1} | Sessioner: {2}
+ui.profile	Profil
+ui.clicks_3	Klik
+ui.stop_reason	Stopårsag
+ui.mode	Tilstand
+ui.export_csv	EKSPORTÉR CSV
+ui.cycles	Cyklusser
+ui.restart_as_admin	GENSTART SOM ADMIN
+ui.suppress_matching_hotkeys	Undertryk matchende genvejstaster
+ui.keyboard_automation	TASTATURAUTOMATISERING
+ui.key_none_mouse	Tast (Ingen = mus)
+ui.choose_a_key_here_then_use_repeat_or_hold_in_the_main_window_position_seque	Vælg en tast her, og vælg Gentag eller Hold i hovedvinduet. Punktsekvenser bruger kun museklik.
+ui.client_relative_coordinates_target_app_required	Vinduesrelative koordinater (kræver målprogram)
+ui.changing_coordinate_mode_does_not_convert_existing_points_pick_them_again_w	Skift af koordinattilstand konverterer ikke eksisterende punkter. Vælg dem igen.
+ui.inherit_mouse_button	Brug standardmuseknap
+ui.step_button	Museknap for trin
+ui.clicks_per_step	Klik pr. trin
+ui.delay_variation	Variation i pause (%)
+ui.record_clicks_15_sec	OPTAG KLIK (15 SEK)
+ui.recording_appends_physical_clicks_and_their_timing_for_15_seconds_playback_	Optagelse tilføjer fysiske klik og deres timing i 15 sekunder. Afspilning bruger punktsekvens.
+ui.relative_points_require_a_target_process	Vinduesrelative punkter kræver et målprogram
+ui.point_sequences_require_mouse_automation	Punktsekvenser kræver museautomatisering
+ui.choose_a_different_automation_key_and_hotkey	Vælg en anden automatiseringstast end genvejstasten
+ui.recording_for_15_seconds_click_in_the_target_application	Optager i 15 sekunder; klik i målprogrammet.
+ui.recorded_clicks	Optagede klik: 
+ui.key_hold	TAST HOLD: 
+ui.key_rate	TASTEHASTIGHED: 
+ui.start_toggle_hold	Start / skift / hold
+ui.position	Position
+ui.import_profile	Importér profil
+ui.export_profile	Eksportér profil
+ui.global_hotkeys_use_physical_presses_only_matching_events_can_optionally_be_	Globale genveje bruger kun fysiske tryk. Matchende hændelser kan valgfrit undertrykkes.
+ui.profile_imported	Profil importeret: 
+ui.profile_exported	Profil eksporteret: 
+
+input.keyboard_failed_code	Tastaturinput mislykkedes ({0})
+input.keyboard_partial	Delvist tastaturinput: slip tasten fysisk
+input.keyboard_failed	Tastaturinput mislykkedes
+mode.cycle	Hold/slip
+mode.hold	Musehold
+mode.sequence	Punktsekvens
+mode.click	Klik
+reason.stopped	Stoppet
+ui.language	Sprog
+ui.cps_p99	CPS · p99 Δ {0:0.00} ms
+ui.p99_description	Klikmotorens intervalafvigelse (p99) over seneste målinger; ikke modtagerens timing.
+ui.target_window_changed	Målvinduet har ændret sig

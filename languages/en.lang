@@ -1,0 +1,234 @@
+# Stable key<TAB>translation. UTF-8. Preserve placeholders and trailing spaces.
+ui.could_not_read_update_configuration	Could not read update configuration: 
+ui.check_for_updates	Check for updates
+ui.check_automatically_on_startup	Check automatically on startup
+ui.open_release_page	Open release page
+ui.updates_are_not_configured_enter_owner_repository_in_release_repository_txt	Updates are not configured. Enter owner/repository in release-repository.txt next to the executable, then restart.
+ui.already_checking_for_updates	Already checking for updates.
+ui.update_check_failed	Update check failed: 
+ui.no_newer_stable_version_found	No newer stable version found.
+ui.new_version_available	New version available: 
+ui.open_the_release_page_to_download_and_install_the_update_yourself	Open the release page to download and install the update yourself?
+ui.use_the_menu_to_open_the_release_page	Use the menu to open the release page.
+ui.start_or_stop_autoclicker	Start or stop autoclicker
+ui.mouse_hold_cps_not_applicable	MOUSE HOLD — CPS NOT APPLICABLE
+ui.pulse_target_deviation	PULSE / TARGET DEVIATION
+ui.actual_0_0_0_1_0_0_cps_2_0_0_0_0_0_0	ACTUAL {0:0.0} / {1:0.0} CPS    Δ {2:+0.0;-0.0;0.0}%
+ui.profiles	PROFILES
+ui.load_profile	Load profile
+ui.select_a_profile_or_save_your_current_settings	Select a profile or save your current settings.
+ui.close	CLOSE
+ui.profiles_recovered_from_backup	Profiles recovered from backup.
+ui.profiles_could_not_be_read_the_existing_file_is_protected_from_being_overwr	Profiles could not be read; the existing file is protected from being overwritten.
+ui.target_cps	TARGET CPS
+ui.actual_cps_2_sec	ACTUAL CPS (2 SEC.)
+ui.controls	CONTROLS
+ui.advanced	ADVANCED
+ui.speed_cps	SPEED (CPS)
+ui.click_interval	CLICK INTERVAL
+ui.click_interval_2	Click interval
+ui.milliseconds	Milliseconds
+ui.seconds	Seconds
+ui.left_click	Left click
+ui.right_click	Right click
+ui.middle_click	Middle click
+ui.x1_back	X1 (back)
+ui.x2_forward	X2 (forward)
+ui.mouse_button	Mouse button
+ui.trigger_mode	TRIGGER MODE
+ui.hold	HOLD
+ui.hold_the_hotkey_down_or_select_toggle	Hold the hotkey down, or select Toggle.
+ui.mouse_action	MOUSE ACTION
+ui.repeat_clicks	REPEAT CLICKS
+ui.hold_mouse_button	HOLD MOUSE BUTTON
+ui.press_time_ms	PRESS TIME (MS)
+ui.press_time	Press time
+ui.jitter_normal_distribution	JITTER (NORMAL DISTRIBUTION)
+ui.click_limit	CLICK LIMIT
+ui.duration_sec	DURATION (SEC)
+ui.delayed_start_sec	DELAYED START (SEC)
+ui.schedule	SCHEDULE
+ui.double_click	Double click
+ui.click_sound	Click sound
+ui.test_clicks_here	TEST CLICKS HERE
+ui.held_down	 — HELD DOWN
+ui.registered	 — REGISTERED
+ui.automation	AUTOMATION
+ui.activate	ACTIVATE
+ui.click_the_switch_or_press_f6	Click the switch or press F6
+ui.clicks	Clicks:
+ui.could_not_load_profiles	Could not load profiles: 
+ui.panel_loaded_ready	Panel loaded — ready
+ui.global_hotkeys_could_not_start	Global hotkeys could not start
+ui.windows_input_hooks_could_not_be_created	Windows input hooks could not be created
+ui.safety_stop_physical_mouse_movement	Safety stop: physical mouse movement
+ui.safety_stop_corner	Safety stop: corner
+ui.emergency_stop	Emergency stop: 
+ui.stop_hotkey	Stop hotkey: 
+ui.hold_hotkey_released	Hold hotkey released
+ui.paused_window	PAUSED — WINDOW
+ui.active	ACTIVE
+ui.starting_in	STARTING IN 
+ui.click_the_switch_to_start	Click the switch to start
+ui.could_not_save_settings	Could not save settings: 
+ui.automation_updated	Automation updated
+ui.profile_loaded	Profile loaded: 
+ui.save_as_new_profile	Save as new profile
+ui.update_active_profile	Update active profile
+ui.delete_active_profile	Delete active profile
+ui.delete_profile	Delete profile 
+ui.profiles_2	Profiles
+ui.save_profile	Save profile
+ui.profile_name_e_g_work	Profile name (e.g. Work)
+ui.save	SAVE
+ui.overwrite_profile	Overwrite profile?
+ui.profile_saved	Profile saved: 
+ui.input_hook_unavailable	Input hook unavailable
+ui.could_not_move_cursor	Could not move cursor
+ui.mouse_input_error_see_advanced_log	Mouse input error — see advanced log
+ui.hotkeys_unavailable	Hotkeys unavailable
+ui.stopped_mouse_hold_ended	Stopped — mouse hold ended
+ui.stopped	Stopped — 
+ui.clicks_2	 clicks
+ui.skipped_delay_approx	Skipped (delay): approx. 
+ui.start_refused_safety_stop_and_hotkeys_require_working_input_hooks	Start refused: safety stop and hotkeys require working input hooks
+ui.start_refused_point_sequence_is_empty	Start refused: point sequence is empty
+ui.select_a_trigger_other_than_the_automated_mouse_button	Select a trigger other than the automated mouse button
+ui.start_refused_cursor_is_in_the_failsafe_corner	Start refused: cursor is in the failsafe corner
+ui.mouse_hold_stop	Mouse hold — stop: 
+ui.point_sequence_stop	Point sequence — stop: 
+ui.one_click_every	One click every 
+ui.started_hold_release_cycle	Started — hold/release cycle
+ui.started_holding_mouse_button	Started — holding mouse button
+ui.started_point_sequence	Started — point sequence
+ui.started	Started — 
+ui.partial_mouse_input_could_not_release_button_press_and_release_it_physicall	Partial mouse input: could not release button. Press and release it physically.
+ui.sendinput_rejected_click	SendInput rejected click (
+ui.2_error_code	/2, error code 
+ui.check_target_application_permissions	). Check target application permissions.
+ui.sendinput_rejected_mouse_input_error_code	SendInput rejected mouse input (error code 
+ui.point_sequences_require_repeated_clicks	Point sequences require repeated clicks
+ui.hold_release_cycle	HOLD / RELEASE CYCLE
+ui.continuous_mouse_hold	CONTINUOUS MOUSE HOLD
+ui.target_cps_sequence	TARGET CPS (SEQUENCE)
+ui.cycle	CYCLE
+ui.target_cps_limited	TARGET CPS (LIMITED)
+ui.sec	 SEC
+ui.change_position_mode_to_use_speed_presets	Change position mode to use speed presets
+ui.applied	 applied
+ui.scheduled_start_canceled	Scheduled start canceled
+ui.stop_autoclicker_before_scheduling	Stop autoclicker before scheduling
+ui.select_a_delay_greater_than_0	Select a delay greater than 0
+ui.cancel	CANCEL
+ui.scheduled_start_in	Scheduled start in 
+ui.sec_2	 sec.
+ui.speed_cps_2	Speed (CPS)
+ui.automation_and_safety	Automation and safety
+ui.changes_take_effect_on_the_next_start	Changes take effect on the next start.
+ui.save_settings	SAVE SETTINGS
+ui.hotkeys	HOTKEYS
+ui.separate_stop_optional	Separate stop (optional)
+ui.emergency_stop_2	Emergency stop
+ui.global_hotkeys_use_physical_presses_only_and_also_reach_the_foreground_app_	Global hotkeys use physical presses only and also reach the foreground app. Prefer keys without other functions.
+ui.click_position	CLICK POSITION
+ui.follow_cursor	Follow cursor
+ui.fixed_position	Fixed position
+ui.point_sequence	Point sequence
+ui.pick_with_click	PICK WITH CLICK
+ui.random_offset_pixels	Random offset ± pixels
+ui.delay_after_point_ms	Delay after point (ms)
+ui.add	ADD
+ui.pick_point	PICK POINT
+ui.update	UPDATE
+ui.remove	REMOVE
+ui.sequences_repeat_in_order_delay_begins_after_each_completed_click_double_cl	Sequences repeat in order. Delay begins after each completed click. Double clicks, jitter and mouse hold are disabled for sequences.
+ui.safety_and_windows	SAFETY AND WINDOWS
+ui.stop_on_physical_mouse_movement	Stop on physical mouse movement
+ui.failsafe_at_top_left_corner_of_primary_screen	Failsafe at top-left corner of primary screen
+ui.only_app_empty_all	Only app (empty = all)
+ui.select_or_enter_a_process_name_without_exe_clicking_pauses_without_accumula	Select or enter a process name without .exe. Clicking pauses without accumulating a backlog when another window is active.
+ui.mouse_hold_cycles	MOUSE HOLD CYCLES
+ui.repeat_hold_and_release	Repeat hold and release
+ui.hold_down_ms	Hold down (ms)
+ui.release_pause_ms	Release / pause (ms)
+ui.applies_to_the_selected_mouse_button_the_click_limit_counts_completed_hold_	Applies to the selected mouse button. The click limit counts completed hold cycles. 0 = unlimited.
+ui.could_not_activate_global_mouse_input	Could not activate global mouse input.
+ui.click_the_desired_point_within_15_seconds	Click the desired point within 15 seconds.
+ui.point_selected	Point selected: 
+ui.point_selection_canceled	Point selection canceled.
+ui.hotkeys_must_be_different	Hotkeys must be different.
+ui.add_at_least_one_point_to_the_sequence	Add at least one point to the sequence.
+ui.none	None
+ui.click_interval_unit	Click interval unit
+ui.could_not_start_click_engine	Could not start click engine: 
+ui.mouse_button_control_missing	Mouse button control missing
+ui.mouse_input_error	Mouse input error: 
+ui.could_not_release_mouse_button	Could not release mouse button: 
+ui.click_limit_reached	Click limit reached
+ui.duration_limit_reached	Duration limit reached
+ui.click_error	Click error: 
+ui.engine_error	Engine error: 
+ui.sf_autoclicker_is_already_running_check_the_system_tray	SF Autoclicker is already running. Check the system tray.
+ui.sf_autoclicker_is_already_running_with_different_permissions	SF Autoclicker is already running with different permissions.
+ui.could_not_load_statistics	Could not load statistics: 
+ui.open_window	Open window
+ui.minimize_to_system_tray	Minimize to system tray
+ui.always_on_top	Always on top
+ui.start_minimized	Start minimized
+ui.start_with_windows	Start with Windows
+ui.statistics_and_csv	Statistics and CSV
+ui.restart_as_administrator	Restart as administrator
+ui.exit	Exit
+ui.could_not_change_windows_startup	Could not change Windows startup: 
+ui.could_not_start_a_new_instance	Could not start a new instance.
+ui.restart_failed	Restart failed: 
+ui.uipi_higher_integrity_level	UIPI: Higher integrity level
+ui.uipi_the_target_has_a_higher_integrity_level_windows_may_block_input	UIPI: The target has a higher integrity level. Windows may block input.
+ui.could_not_save_statistics	Could not save statistics: 
+ui.total_clicks_0_n0_longest_run_1_sessions_2	Total clicks: {0:N0} | Longest run: {1} | Sessions: {2}
+ui.profile	Profile
+ui.clicks_3	Clicks
+ui.stop_reason	Stop reason
+ui.mode	Mode
+ui.export_csv	EXPORT CSV
+ui.cycles	Cycles
+ui.restart_as_admin	RESTART AS ADMIN
+ui.suppress_matching_hotkeys	Suppress matching hotkeys
+ui.keyboard_automation	KEYBOARD AUTOMATION
+ui.key_none_mouse	Key (None = mouse)
+ui.choose_a_key_here_then_use_repeat_or_hold_in_the_main_window_position_seque	Choose a key here, then use Repeat or Hold in the main window. Position sequences use mouse clicks only.
+ui.client_relative_coordinates_target_app_required	Client-relative coordinates (target app required)
+ui.changing_coordinate_mode_does_not_convert_existing_points_pick_them_again_w	Changing coordinate mode does not convert existing points. Pick them again when switching modes.
+ui.inherit_mouse_button	Inherit mouse button
+ui.step_button	Step button
+ui.clicks_per_step	Clicks per step
+ui.delay_variation	Delay variation (%)
+ui.record_clicks_15_sec	RECORD CLICKS (15 SEC)
+ui.recording_appends_physical_clicks_and_their_timing_for_15_seconds_playback_	Recording appends physical clicks and their timing for 15 seconds. Playback uses the point sequence mode.
+ui.relative_points_require_a_target_process	Relative points require a target process
+ui.point_sequences_require_mouse_automation	Point sequences require mouse automation
+ui.choose_a_different_automation_key_and_hotkey	Choose a different automation key and hotkey
+ui.recording_for_15_seconds_click_in_the_target_application	Recording for 15 seconds; click in the target application.
+ui.recorded_clicks	Recorded clicks: 
+ui.key_hold	KEY HOLD: 
+ui.key_rate	KEY RATE: 
+ui.start_toggle_hold	Start / toggle / hold
+ui.position	Position
+ui.import_profile	Import profile
+ui.export_profile	Export profile
+ui.global_hotkeys_use_physical_presses_only_matching_events_can_optionally_be_	Global hotkeys use physical presses only. Matching events can optionally be suppressed.
+ui.profile_imported	Profile imported: 
+ui.profile_exported	Profile exported: 
+
+input.keyboard_failed_code	Keyboard injection failed ({0})
+input.keyboard_partial	Partial keyboard injection: release the key physically
+input.keyboard_failed	Keyboard injection failed
+mode.cycle	Hold/release
+mode.hold	Hold
+mode.sequence	Sequence
+mode.click	Click
+reason.stopped	Stopped
+ui.language	Language
+ui.cps_p99	CPS · p99 Δ {0:0.00} ms
+ui.p99_description	Scheduler interval error (p99) over the recent sample; not receiver timing.
+ui.target_window_changed	Target window changed

@@ -1,0 +1,20 @@
+name: Bug report
+description: Report a reproducible defect
+title: '[Bug]: '
+body:
+  - type: input
+    id: version
+    attributes:
+      label: SF Autoclicker and Windows version
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce, expected and actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Test output or logs (remove private data)

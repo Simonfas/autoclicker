@@ -1,0 +1,55 @@
+name: Windows distribution
+on:
+  workflow_dispatch:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+  id-token: write
+  attestations: write
+jobs:
+  package:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Install Inno Setup if missing
+        shell: powershell
+        run: |
+          $iscc = Join-Path ${env:ProgramFiles(x86)} 'Inno Setup 6\ISCC.exe'
+          if (!(Test-Path $iscc)) {
+            choco install innosetup -y --no-progress
+            if ($LASTEXITCODE -ne 0) { throw 'Inno Setup installation failed' }
+          }
+      - name: Check release tag
+        if: startsWith(github.ref, 'refs/tags/')
+        shell: powershell
+        run: |
+          $source = Get-Content -Raw AppRelease.cs
+          if ($source -notmatch 'VersionText\s*=\s*"(\d+\.\d+\.\d+)"') { throw 'Version missing' }
+          if ($env:GITHUB_REF_NAME -ne ('v' + $Matches[1])) { throw 'Tag must match AppRelease.VersionText' }
+      - name: Build, test and package (unsigned)
+        shell: powershell
+        run: .\package.ps1 -Repository $env:GITHUB_REPOSITORY -Sdk
+      - name: Attest the actual packaged artifacts
+        uses: actions/attest-build-provenance@e8998f949152b193b063cb0ec769d69d929409be # v2
+        with:
+          subject-path: 'dist/*'
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: sf-autoclicker-release-unsigned
+          path: dist/*
+          if-no-files-found: error
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: sf-autoclicker-website
+          path: website/
+          if-no-files-found: error
+      - name: Create draft GitHub Release (unsigned)
+        if: startsWith(github.ref, 'refs/tags/')
+        shell: powershell
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create $env:GITHUB_REF_NAME dist/SF-Autoclicker-Setup.exe dist/SF-Autoclicker-Portable.zip dist/SHA256SUMS.txt --draft --verify-tag --title "SF Autoclicker $env:GITHUB_REF_NAME" --notes "Unsigned candidate. Review, test and verify before publishing. See code signing policy in docs/CODE_SIGNING.md."
+          if ($LASTEXITCODE -ne 0) { throw 'Draft release creation failed' }

@@ -1,0 +1,7 @@
+# Architecture transition
+
+The SDK projects in `sdk/App`, `sdk/CLI`, and `sdk/Tests` target net48 and share the existing source. This is intentionally a first migration step, not a fully split architecture. The legacy `build.ps1` remains available for users without an SDK; CI builds both paths. The executable product version is `AppRelease.VersionText`; the manifest assembly identity is fixed, not a release number.
+
+Planned assembly boundaries: Core owns scheduling, pure profile schema and state machine; Windows owns input injection, hotkeys, timers and foreground/window adapters; App and CLI consume those interfaces. Currently Core still references WinForms key names and native timing, and GUI/CLI compile shared files. The scheduler worker and safety methods are already split into partial files; they still share state. Extract interfaces and migrate tests incrementally, before expanding macro functionality. The xUnit suite wraps the existing real-time tests and adds pure percentile tests; a fake clock and deterministic scheduler tests remain to be implemented.
+
+Profile schema 0 (missing version) maps to schema 1 with existing normalization, preserving explicit press duration and extended sequence fields. Unknown future schemas are rejected without fallback overwrite. Test fixtures cover representative 1.0.4/1.1.0 JSON fields; full real-world profile compatibility requires additional fixture collection and manual checks.

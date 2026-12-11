@@ -1,0 +1,3 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><AssemblyName>sf-autoclicker-cli</AssemblyName><StartupObject>SfAutoClicker.Cli</StartupObject></PropertyGroup>
+</Project>

@@ -1,0 +1,27 @@
+name: Benchmark submission
+description: Submit reproducible results from a Windows machine
+title: '[Benchmark]: '
+body:
+  - type: input
+    id: version
+    attributes:
+      label: SF Autoclicker version and commit or executable SHA-256
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Windows build, CPU, RAM, monitor scaling, battery/AC, power plan and background workload
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: Attach reviewed environment.json, full CSVs and raw interval files; remove personal details
+      description: Include aborted trials and note missing cells or unsupported timer options. Do not attach private profiles.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Observations and comparison software/version (if any)

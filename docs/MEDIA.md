@@ -1,0 +1,3 @@
+# Genuine Windows media
+
+Build the executable and use a disposable profile. Capture the main window, Automation and Profiles with `tools/Capture-Screenshots.ps1 -Name main` (repeat with automation/profiles). Record a short safe UI interaction with Windows Snipping Tool or OBS, then convert the actual recording to GIF, e.g. `ffmpeg -i demo.mp4 -vf "fps=12,scale=720:-1:flags=lanczos" demo.gif`. Review for personal information. Save real media as `docs/media/main.png`, `automation.png`, `profiles.png`, `demo.gif`. Run `tools/Publish-Media.ps1` to copy verified assets into the website and add the README gallery. Do not substitute illustrations or reuse old-version screenshots as current evidence.

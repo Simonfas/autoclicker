@@ -1,0 +1,23 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <Deterministic>true</Deterministic>
+    <EnableNETAnalyzers>true</EnableNETAnalyzers>
+    <AnalysisLevel>latest</AnalysisLevel>
+    <ApplicationManifest>$(MSBuildThisFileDirectory)../app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net48" Version="1.0.3" PrivateAssets="all" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)../languages/en.lang" LogicalName="lang.en" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)../languages/da.lang" LogicalName="lang.da" />
+    <Compile Include="$(MSBuildThisFileDirectory)../*.cs" Exclude="$(MSBuildThisFileDirectory)../EngineTests.cs;$(MSBuildThisFileDirectory)../*.old.cs;$(MSBuildThisFileDirectory)../*.bak.cs;$(MSBuildThisFileDirectory)../*.backup.cs;$(MSBuildThisFileDirectory)../*.copy.cs" />
+  </ItemGroup>
+</Project>

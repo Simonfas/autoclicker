@@ -1,0 +1,3 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>WinExe</OutputType><AssemblyName>sf-autoclicker</AssemblyName><StartupObject>SfAutoClicker.Program</StartupObject></PropertyGroup>
+</Project>
