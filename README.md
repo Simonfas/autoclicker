@@ -15,11 +15,11 @@ Actual rates depend on Windows, hardware and the target. Applications may reject
 
 ## Build and install
 
-On Windows 10/11 with .NET Framework 4.x, run `Byg.bat` or `powershell -NoProfile -ExecutionPolicy Bypass -File .\build.ps1 -Test`. This compiles `sf-autoclicker.exe` and `sf-autoclicker-cli.exe`. The source archive is not a prebuilt executable. Run `Test-profiler.bat` for desktop regression checks in an interactive session.
+On Windows 10/11 with .NET Framework 4.x, run `build.bat` or `powershell -NoProfile -ExecutionPolicy Bypass -File .\build.ps1 -Test`. This compiles `sf-autoclicker.exe` and `sf-autoclicker-cli.exe`. The source archive is not a prebuilt executable. Run `test-profiles.bat` for desktop regression checks in an interactive session.
 
 An optional .NET SDK build targeting net48 is available via `build-sdk.ps1 -Test` (includes xUnit). See [architecture](docs/ARCHITECTURE.md).
 
-For an installer, install Inno Setup 6 and run `Pak.bat`, or `powershell -NoProfile -ExecutionPolicy Bypass -File .\package.ps1 -Repository OWNER/REPO`. See [release guide](RELEASING.md). Uninstall via Windows Installed apps, or delete the portable folder after backing up its `data/` directory. Installed profiles remain in AppData. The portable ZIP includes `portable.flag` and stores profiles, settings and statistics in adjacent `data/`.
+For an installer, install Inno Setup 6 and run `package.bat`, or `powershell -NoProfile -ExecutionPolicy Bypass -File .\package.ps1 -Repository OWNER/REPO`. See [release guide](RELEASING.md). Uninstall via Windows Installed apps, or delete the portable folder after backing up its `data/` directory. Installed profiles remain in AppData. The portable ZIP includes `portable.flag` and stores profiles, settings and statistics in adjacent `data/`.
 
 ## Getting started
 

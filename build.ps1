@@ -5,7 +5,7 @@ if (-not (Test-Path -LiteralPath $compiler)) {
     $compiler = "$env:WINDIR\Microsoft.NET\Framework\v4.0.30319\csc.exe"
 }
 if (-not (Test-Path -LiteralPath $compiler)) {
-    throw 'Kunne ikke finde .NET Framework 4.x C#-compileren. Aktivér eller reparer .NET Framework i Windows.'
+    throw 'Could not find the .NET Framework 4.x C# compiler. Enable or repair .NET Framework in Windows.'
 }
 Push-Location -LiteralPath $PSScriptRoot
 try {
@@ -16,22 +16,22 @@ try {
         $testExe = Join-Path ([System.IO.Path]::GetTempPath()) ('sf-autoclicker-tests-' + [Guid]::NewGuid().ToString('N') + '.exe')
         try {
             & $compiler /nologo /codepage:65001 /optimize+ /target:exe "/out:$testExe" /win32manifest:app.manifest @references @resources @sources EngineTests.cs /main:EngineTests
-            if ($LASTEXITCODE -ne 0) { throw 'Testkompilering mislykkedes.' }
+            if ($LASTEXITCODE -ne 0) { throw 'Test compilation failed.' }
             if ($Test) {
                 & $testExe
-                if ($LASTEXITCODE -ne 0) { throw 'Motortest mislykkedes.' }
+                if ($LASTEXITCODE -ne 0) { throw 'Engine tests failed.' }
             }
             if ($UiTest) {
                 & $testExe --ui
-                if ($LASTEXITCODE -ne 0) { throw 'Profilvinduestest mislykkedes.' }
+                if ($LASTEXITCODE -ne 0) { throw 'Profile window tests failed.' }
             }
         } finally { Remove-Item -LiteralPath $testExe -ErrorAction SilentlyContinue }
     }
     & $compiler /nologo /codepage:65001 /optimize+ /target:winexe /platform:anycpu `
         /out:sf-autoclicker.exe /win32manifest:app.manifest `
         @references @resources @sources /main:SfAutoClicker.Program
-    if ($LASTEXITCODE -ne 0) { throw "Build mislykkedes med exitkode $LASTEXITCODE." }
+    if ($LASTEXITCODE -ne 0) { throw "Build failed with exit code $LASTEXITCODE." }
     & $compiler /nologo /codepage:65001 /optimize+ /target:exe /platform:anycpu /out:sf-autoclicker-cli.exe /win32manifest:app.manifest @references @resources @sources /main:SfAutoClicker.Cli
     if ($LASTEXITCODE -ne 0) { throw 'CLI compilation failed.' }
-    Write-Output "Bygget: $((Resolve-Path -LiteralPath '.\sf-autoclicker.exe').Path)"
+    Write-Output "Built: $((Resolve-Path -LiteralPath '.\sf-autoclicker.exe').Path)"
 } finally { Pop-Location }

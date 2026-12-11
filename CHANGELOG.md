@@ -1,6 +1,7 @@
 # Changelog
 
 ## 1.2.0 — development candidate
+- Standardize English build script filenames: `build.bat`, `package.bat` and `test-profiles.bat`; update documentation and website instructions.
 - Apply the DPI and Windows compatibility manifest to CLI and test builds.
 - Portable marker and adjacent data directory; smaller installer and portable packages.
 - Localize keyboard injection errors; version profile storage and preserve legacy fields.
