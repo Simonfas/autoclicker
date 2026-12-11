@@ -59,3 +59,36 @@
   }
   checkRelease();
 })();
+
+/* Native disclosure works without JS; enhance dismissal and the quick-nav state. */
+(() => {
+  const menu=document.getElementById("mobile-menu");
+  if(menu){
+    menu.addEventListener("click",event=>{if(event.target.closest("a"))menu.open=false;});
+    document.addEventListener("click",event=>{if(menu.open&&!menu.contains(event.target))menu.open=false;});
+    document.addEventListener("keydown",event=>{if(event.key==="Escape"&&menu.open){menu.open=false;menu.querySelector("summary").focus();}});
+    const wide=window.matchMedia("(min-width:761px)");
+    const closeWide=event=>{if(event.matches)menu.open=false;};
+    if(wide.addEventListener)wide.addEventListener("change",closeWide);
+    else if(wide.addListener)wide.addListener(closeWide);
+  }
+  const dock=document.querySelector(".mobile-dock");
+  if(!dock)return;
+  const links=Array.from(dock.querySelectorAll("a[href^='#']"));
+  const setActive=id=>links.forEach(link=>{if(link.getAttribute("href")==="#"+id)link.setAttribute("aria-current","location");else link.removeAttribute("aria-current");});
+  const targets=links.map(link=>document.getElementById(link.hash.slice(1))).filter(Boolean);
+  let queued=false;
+  function refresh(){
+    queued=false;
+    const edge=(document.querySelector(".site-header")?.getBoundingClientRect().bottom||0)+40;
+    let active="top";
+    for(const target of targets){if(target.getBoundingClientRect().top<=edge)active=target.id;}
+    const download=document.getElementById("download");
+    if(download&&download.getBoundingClientRect().bottom<edge)active="";
+    setActive(active);
+  }
+  function schedule(){if(!queued){queued=true;requestAnimationFrame(refresh);}}
+  addEventListener("scroll",schedule,{passive:true});
+  addEventListener("resize",schedule,{passive:true});
+  schedule();
+})();
